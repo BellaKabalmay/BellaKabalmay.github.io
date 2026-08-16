@@ -1,0 +1,209 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bella Chyntia Kabalmay — Portfolio",
+    "section": "",
+    "text": "Welcome\nHi, I’m Bella Chyntia Kabalmay — an urban spatial scientist working at the intersection of GIS, remote sensing, and quantitative spatial analysis. I hold an MSc in Urban Spatial Science from the Centre for Advanced Spatial Analysis (CASA), UCL.\n[Add 2–3 sentences here about your background, interests, and what kind of role you’re looking for — e.g. GIS analyst, spatial data scientist, urban analytics.]\n📍 [Location] · ✉️ [your email] · 🔗 [LinkedIn] · 💻 GitHub",
+    "crumbs": [
+      "Welcome"
+    ]
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Bella Chyntia Kabalmay — Portfolio",
+    "section": "Projects",
+    "text": "Projects\n\n\nMSc Dissertation · UCL CASA · 2025\n\n\nUrban Form, Heat Exposure & Socioeconomic Status in Miami-Dade County\nA decomposition analysis of how urban form explains the relationship between heat exposure and income, using Google Earth Engine, QGIS, and R (Blinder-Oaxaca decomposition).\n\n\n\n\nComing soon\n\n\nMore projects\nAdditional coursework and personal GIS/spatial analysis projects will be added here.",
+    "crumbs": [
+      "Welcome"
+    ]
+  },
+  {
+    "objectID": "dissertation-overview.html",
+    "href": "dissertation-overview.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Summary\nMSc Dissertation · Urban Spatial Science · Centre for Advanced Spatial Analysis (CASA), University College London · 2025\n[Replace this paragraph with your own 3–5 sentence summary. Suggested angle: why urban heat + equity matters in Miami-Dade, what the dissertation does methodologically (satellite-derived heat exposure + socioeconomic + urban form data, decomposition analysis), and the headline takeaway.]\nRising land surface temperatures disproportionately affect lower-income communities in many US cities, but the mechanisms behind this “heat gap” are often unclear — is it simply that poorer neighbourhoods are hotter, or is the gap explained by measurable differences in urban form, such as vegetation cover, building density, and impervious surface? This dissertation investigates that question for Miami-Dade County, Florida, combining satellite-derived land surface temperature (LST) and vegetation data with census-tract socioeconomic indicators, and uses a Blinder-Oaxaca decomposition to separate the heat–income gap into a portion explained by urban form and a residual, unexplained portion.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Overview</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-overview.html#research-question",
+    "href": "dissertation-overview.html#research-question",
+    "title": "Overview",
+    "section": "Research Question",
+    "text": "Research Question\nTo what extent does urban form explain the relationship between heat exposure and socioeconomic status in Miami-Dade County, Florida?\n\nSub-questions\nSQ1. Is there a statistically significant difference in heat exposure (land surface temperature) between lower-income and higher-income census tracts in Miami-Dade County?\nSQ2. How does the relationship between urban form (e.g. vegetation cover, building density, impervious surface) and heat exposure differ across income groups?\nSQ3. To what extent can the heat exposure gap between income groups be decomposed into a portion explained by differences in urban form versus an unexplained residual?\n\n\n\n\n\n\nNote\n\n\n\nThe three sub-questions above are drafted from the analysis workflow (income-group comparison → per-group regression → Blinder-Oaxaca decomposition) in the Dissertation_MiamiHeat repository. Swap in the exact wording from your dissertation text before publishing.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Overview</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-overview.html#study-area",
+    "href": "dissertation-overview.html#study-area",
+    "title": "Overview",
+    "section": "Study Area",
+    "text": "Study Area\nMiami-Dade County, Florida — chosen for its pronounced socioeconomic disparities, tropical climate with high year-round heat exposure risk, and rich open geospatial data (Social Vulnerability Index, building footprints, land cover).\n[Optional: add a study area map image here, e.g. ![](images/study-area.png)]",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Overview</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-methodology.html",
+    "href": "dissertation-methodology.html",
+    "title": "Methodology",
+    "section": "",
+    "text": "Data Pipeline\nThe analysis follows a four-stage workflow, moving from description to explanation. Data preparation combines remote sensing (Google Earth Engine) and GIS (QGIS) before the statistical analysis is carried out in R.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-methodology.html#data-pipeline",
+    "href": "dissertation-methodology.html#data-pipeline",
+    "title": "Methodology",
+    "section": "",
+    "text": "Google Earth Engine (GEE) — extract summer 2022 Land Surface Temperature (LST) and NDVI (vegetation index) for Miami-Dade County from Landsat imagery (GEE/LST_NDVI_MiamiDade_2022.js).\nQGIS — spatially join the extracted LST/NDVI rasters with the CDC/ATSDR Social Vulnerability Index (SVI), building footprints, impervious surface, and green space layers at the census-tract level.\nR — run the statistical analysis (four stages below).",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-methodology.html#analysis-stages",
+    "href": "dissertation-methodology.html#analysis-stages",
+    "title": "Methodology",
+    "section": "Analysis Stages",
+    "text": "Analysis Stages\n\n1. Descriptive Statistics\nSummary statistics, correlation matrices, and distribution plots for heat exposure, socioeconomic indicators, and urban form variables across Miami-Dade census tracts.\n\n\n2. Gap Test\nCensus tracts are split into income groups; a Welch’s t-test (and ANOVA) tests whether the difference in mean heat exposure between groups is statistically significant — establishing whether a heat–income gap exists (SQ1).\n\n\n3. Regression by Income Group\nSeparate OLS regression models estimate the relationship between urban form variables and heat exposure within each income group, allowing the strength of that relationship to differ across groups (SQ2).\n\n\n4. Blinder-Oaxaca Decomposition\nThe mean heat exposure gap between income groups is decomposed into:\n\nan explained component — the portion attributable to differences in urban form characteristics (vegetation, building density, impervious surface) between groups, and\nan unexplained component — the residual gap not accounted for by those characteristics (SQ3).\n\n\n\n\n\n\n\nNote\n\n\n\nAn additional bimodality test on the income/building-density distributions is used as a robustness check on the income-group split — see R/06_bimodality.R on the Code page.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-methodology.html#tools",
+    "href": "dissertation-methodology.html#tools",
+    "title": "Methodology",
+    "section": "Tools",
+    "text": "Tools\n\n\n\n\n\n\n\nTool\nRole\n\n\n\n\nGoogle Earth Engine\nSatellite-derived LST and NDVI extraction (JavaScript API)\n\n\nQGIS\nSpatial joins and data preparation across raster/vector layers\n\n\nR\nStatistical analysis: descriptives, t-test/ANOVA, regression, Blinder-Oaxaca decomposition\n\n\n\n[Optional: add a methodology flow diagram here, e.g. ![](images/methodology-flow.png)]",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html",
+    "href": "dissertation-findings.html",
+    "title": "Key Findings",
+    "section": "",
+    "text": "Headline Takeaways",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html#headline-takeaways",
+    "href": "dissertation-findings.html#headline-takeaways",
+    "title": "Key Findings",
+    "section": "",
+    "text": "[Finding 1] — e.g. summary of the magnitude and significance of the heat–income gap (from the t-test/ANOVA, SQ1).\n[Finding 2] — e.g. how the urban form–heat relationship differed between income groups (from the per-group regressions, SQ2).\n[Finding 3] — e.g. the split between “explained” (urban form) and “unexplained” shares of the gap (from the Blinder-Oaxaca decomposition, SQ3).\n[Finding 4] — e.g. any robustness/bimodality result worth flagging.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html#sq1-is-there-a-heat-exposure-gap-between-income-groups",
+    "href": "dissertation-findings.html#sq1-is-there-a-heat-exposure-gap-between-income-groups",
+    "title": "Key Findings",
+    "section": "SQ1 — Is there a heat exposure gap between income groups?",
+    "text": "SQ1 — Is there a heat exposure gap between income groups?\n[Report the t-test/ANOVA result: mean LST by group, test statistic, p-value, and what it means in plain language.]\n[Optional figure, e.g.] ![Distribution of LST by income group](images/fig-lst-by-income.png)",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html#sq2-how-does-urban-form-relate-to-heat-exposure-across-income-groups",
+    "href": "dissertation-findings.html#sq2-how-does-urban-form-relate-to-heat-exposure-across-income-groups",
+    "title": "Key Findings",
+    "section": "SQ2 — How does urban form relate to heat exposure across income groups?",
+    "text": "SQ2 — How does urban form relate to heat exposure across income groups?\n[Summarise the per-group regression results: which urban form variables mattered most in each group, and how the coefficients differed.]\n[Optional figure, e.g.] ![Regression coefficients by income group](images/fig-regression-coeffs.png)",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html#sq3-how-much-of-the-gap-does-urban-form-explain",
+    "href": "dissertation-findings.html#sq3-how-much-of-the-gap-does-urban-form-explain",
+    "title": "Key Findings",
+    "section": "SQ3 — How much of the gap does urban form explain?",
+    "text": "SQ3 — How much of the gap does urban form explain?\n[Report the Blinder-Oaxaca decomposition: % explained vs. % unexplained, and which urban form variables contributed most to the explained portion.]\n[Optional figure, e.g.] ![Blinder-Oaxaca decomposition results](images/fig-decomposition.png)",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-findings.html#implications",
+    "href": "dissertation-findings.html#implications",
+    "title": "Key Findings",
+    "section": "Implications",
+    "text": "Implications\n[2–3 sentences: what do these findings suggest for urban planning / heat mitigation policy in Miami-Dade, and what’s the broader relevance for environmental justice research?]\n\n\n\n\n\n\nTip\n\n\n\nTo add a figure: drop the image file in an images/ folder in this repo and reference it with ![caption](images/filename.png). Quarto will render it inline with a caption styled by styles-book.css.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Findings</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-code.html",
+    "href": "dissertation-code.html",
+    "title": "Code",
+    "section": "",
+    "text": "Google Earth Engine\nAll analysis code for this project lives in a separate repository: Dissertation_MiamiHeat.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Code</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-code.html#google-earth-engine",
+    "href": "dissertation-code.html#google-earth-engine",
+    "title": "Code",
+    "section": "",
+    "text": "Script\nDescription\n\n\n\n\nGEE/LST_NDVI_MiamiDade_2022.js\nExtracts summer 2022 Land Surface Temperature (LST) and NDVI for Miami-Dade County from Landsat imagery.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Code</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-code.html#r-analysis",
+    "href": "dissertation-code.html#r-analysis",
+    "title": "Code",
+    "section": "R Analysis",
+    "text": "R Analysis\nScripts run sequentially — 01_setup.R loads the data used by all subsequent analyses.\n\n\n\nScript\nDescription\n\n\n\n\nR/01_setup.R\nLoad packages and initialize the dataset.\n\n\nR/02_descriptive.R\nSummary statistics, correlations, and distribution visualizations.\n\n\nR/03_anova.R\nIncome-group split and Welch’s t-test for the heat exposure gap (SQ1).\n\n\nR/04_regression.R\nSeparate OLS regression models by income group (SQ2).\n\n\nR/05_decomposition.R\nBlinder-Oaxaca decomposition of the heat exposure gap (SQ3).\n\n\nR/06_bimodality.R\nBimodality test and building density robustness check.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Code</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation-code.html#data-preparation",
+    "href": "dissertation-code.html#data-preparation",
+    "title": "Code",
+    "section": "Data Preparation",
+    "text": "Data Preparation\nRasters from Google Earth Engine were joined to census tracts in QGIS alongside the CDC/ATSDR Social Vulnerability Index, building footprint, impervious surface, and green space layers (not scripted — performed interactively in QGIS).\n\n\n\n\n\n\nTip\n\n\n\nSee the repository README for the full workflow and repository structure.",
+    "crumbs": [
+      "Project 1 — Miami-Dade Heat Dissertation",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Code</span>"
+    ]
+  }
+]

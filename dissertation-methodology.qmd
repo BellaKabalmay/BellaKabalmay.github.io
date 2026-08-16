@@ -1,0 +1,40 @@
+# Methodology
+
+The analysis follows a four-stage workflow, moving from description to explanation. Data preparation combines remote sensing (Google Earth Engine) and GIS (QGIS) before the statistical analysis is carried out in R.
+
+## Data Pipeline
+
+1. **Google Earth Engine (GEE)** — extract summer 2022 Land Surface Temperature (LST) and NDVI (vegetation index) for Miami-Dade County from Landsat imagery (`GEE/LST_NDVI_MiamiDade_2022.js`).
+2. **QGIS** — spatially join the extracted LST/NDVI rasters with the CDC/ATSDR Social Vulnerability Index (SVI), building footprints, impervious surface, and green space layers at the census-tract level.
+3. **R** — run the statistical analysis (four stages below).
+
+## Analysis Stages
+
+### 1. Descriptive Statistics
+Summary statistics, correlation matrices, and distribution plots for heat exposure, socioeconomic indicators, and urban form variables across Miami-Dade census tracts.
+
+### 2. Gap Test
+Census tracts are split into income groups; a Welch's t-test (and ANOVA) tests whether the difference in mean heat exposure between groups is statistically significant — establishing *whether* a heat–income gap exists (SQ1).
+
+### 3. Regression by Income Group
+Separate OLS regression models estimate the relationship between urban form variables and heat exposure **within each income group**, allowing the strength of that relationship to differ across groups (SQ2).
+
+### 4. Blinder-Oaxaca Decomposition
+The mean heat exposure gap between income groups is decomposed into:
+
+- an **explained** component — the portion attributable to differences in urban form characteristics (vegetation, building density, impervious surface) between groups, and
+- an **unexplained** component — the residual gap not accounted for by those characteristics (SQ3).
+
+::: {.callout-note}
+An additional bimodality test on the income/building-density distributions is used as a robustness check on the income-group split — see `R/06_bimodality.R` on the [Code](dissertation-code.qmd) page.
+:::
+
+## Tools
+
+| Tool | Role |
+|---|---|
+| **Google Earth Engine** | Satellite-derived LST and NDVI extraction (JavaScript API) |
+| **QGIS** | Spatial joins and data preparation across raster/vector layers |
+| **R** | Statistical analysis: descriptives, t-test/ANOVA, regression, Blinder-Oaxaca decomposition |
+
+*[Optional: add a methodology flow diagram here, e.g. `![](images/methodology-flow.png)`]*

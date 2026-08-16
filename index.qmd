@@ -1,0 +1,31 @@
+# Welcome {.unnumbered}
+
+Hi, I'm **Bella Chyntia Kabalmay** — an urban spatial scientist working at the intersection of GIS, remote sensing, and quantitative spatial analysis. I hold an MSc in Urban Spatial Science from the **Centre for Advanced Spatial Analysis (CASA), UCL**.
+
+*[Add 2–3 sentences here about your background, interests, and what kind of role you're looking for — e.g. GIS analyst, spatial data scientist, urban analytics.]*
+
+📍 *[Location]* · ✉️ *[your email]* · 🔗 *[LinkedIn]* · 💻 [GitHub](https://github.com/BellaKabalmay)
+
+---
+
+## Projects
+
+::: {.project-card}
+::: {.project-meta}
+MSc Dissertation · UCL CASA · 2025
+:::
+
+### [Urban Form, Heat Exposure & Socioeconomic Status in Miami-Dade County](dissertation-overview.qmd)
+
+A decomposition analysis of how urban form explains the relationship between heat exposure and income, using Google Earth Engine, QGIS, and R (Blinder-Oaxaca decomposition).
+:::
+
+::: {.project-card .placeholder}
+::: {.project-meta}
+Coming soon
+:::
+
+### More projects
+
+Additional coursework and personal GIS/spatial analysis projects will be added here.
+:::

@@ -1,0 +1,30 @@
+# Code
+
+All analysis code for this project lives in a separate repository: **[Dissertation_MiamiHeat](https://github.com/BellaKabalmay/Dissertation_MiamiHeat)**.
+
+## Google Earth Engine
+
+| Script | Description |
+|---|---|
+| [`GEE/LST_NDVI_MiamiDade_2022.js`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/GEE/LST_NDVI_MiamiDade_2022.js) | Extracts summer 2022 Land Surface Temperature (LST) and NDVI for Miami-Dade County from Landsat imagery. |
+
+## R Analysis
+
+Scripts run sequentially — `01_setup.R` loads the data used by all subsequent analyses.
+
+| Script | Description |
+|---|---|
+| [`R/01_setup.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/01_setup.R) | Load packages and initialize the dataset. |
+| [`R/02_descriptive.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/02_descriptive.R) | Summary statistics, correlations, and distribution visualizations. |
+| [`R/03_anova.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/03_anova.R) | Income-group split and Welch's t-test for the heat exposure gap (SQ1). |
+| [`R/04_regression.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/04_regression.R) | Separate OLS regression models by income group (SQ2). |
+| [`R/05_decomposition.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/05_decomposition.R) | Blinder-Oaxaca decomposition of the heat exposure gap (SQ3). |
+| [`R/06_bimodality.R`](https://github.com/BellaKabalmay/Dissertation_MiamiHeat/blob/main/R/06_bimodality.R) | Bimodality test and building density robustness check. |
+
+## Data Preparation
+
+Rasters from Google Earth Engine were joined to census tracts in **QGIS** alongside the CDC/ATSDR Social Vulnerability Index, building footprint, impervious surface, and green space layers (not scripted — performed interactively in QGIS).
+
+::: {.callout-tip}
+See the [repository README](https://github.com/BellaKabalmay/Dissertation_MiamiHeat#readme) for the full workflow and repository structure.
+:::

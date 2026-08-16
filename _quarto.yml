@@ -1,0 +1,33 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - .nojekyll
+
+book:
+  title: "Bella Chyntia Kabalmay — Portfolio"
+  subtitle: "MSc Urban Spatial Science, UCL CASA"
+  author: "Bella Chyntia Kabalmay"
+  chapters:
+    - index.qmd
+    - part: "Project 1 — Miami-Dade Heat Dissertation"
+      chapters:
+        - dissertation-overview.qmd
+        - dissertation-methodology.qmd
+        - dissertation-findings.qmd
+        - dissertation-code.qmd
+  # Add more projects here later, e.g.:
+  #   - part: "Project 2 — <name>"
+  #     chapters:
+  #       - project2-overview.qmd
+  #       - ...
+  page-footer:
+    center: "© 2026 Bella Chyntia Kabalmay"
+
+format:
+  html:
+    theme: cosmo
+    css: styles-book.css
+    number-sections: false
+
+editor: visual

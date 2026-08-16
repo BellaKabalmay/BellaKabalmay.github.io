@@ -1,0 +1,38 @@
+# Key Findings
+
+::: {.callout-important}
+This page is a **template**. Replace the placeholders below with your actual results, numbers, and figures from the dissertation before publishing — nothing here should be treated as real findings yet.
+:::
+
+## Headline Takeaways
+
+- **[Finding 1]** — e.g. summary of the magnitude and significance of the heat–income gap (from the t-test/ANOVA, SQ1).
+- **[Finding 2]** — e.g. how the urban form–heat relationship differed between income groups (from the per-group regressions, SQ2).
+- **[Finding 3]** — e.g. the split between "explained" (urban form) and "unexplained" shares of the gap (from the Blinder-Oaxaca decomposition, SQ3).
+- **[Finding 4]** — e.g. any robustness/bimodality result worth flagging.
+
+## SQ1 — Is there a heat exposure gap between income groups?
+
+*[Report the t-test/ANOVA result: mean LST by group, test statistic, p-value, and what it means in plain language.]*
+
+*[Optional figure, e.g.]* `![Distribution of LST by income group](images/fig-lst-by-income.png)`
+
+## SQ2 — How does urban form relate to heat exposure across income groups?
+
+*[Summarise the per-group regression results: which urban form variables mattered most in each group, and how the coefficients differed.]*
+
+*[Optional figure, e.g.]* `![Regression coefficients by income group](images/fig-regression-coeffs.png)`
+
+## SQ3 — How much of the gap does urban form explain?
+
+*[Report the Blinder-Oaxaca decomposition: % explained vs. % unexplained, and which urban form variables contributed most to the explained portion.]*
+
+*[Optional figure, e.g.]* `![Blinder-Oaxaca decomposition results](images/fig-decomposition.png)`
+
+## Implications
+
+*[2–3 sentences: what do these findings suggest for urban planning / heat mitigation policy in Miami-Dade, and what's the broader relevance for environmental justice research?]*
+
+::: {.callout-tip}
+To add a figure: drop the image file in an `images/` folder in this repo and reference it with `![caption](images/filename.png)`. Quarto will render it inline with a caption styled by `styles-book.css`.
+:::

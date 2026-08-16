@@ -1,0 +1,33 @@
+# Overview
+
+**MSc Dissertation · Urban Spatial Science · Centre for Advanced Spatial Analysis (CASA), University College London · 2025**
+
+> *To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida*
+
+## Summary
+
+*[Replace this paragraph with your own 3–5 sentence summary. Suggested angle: why urban heat + equity matters in Miami-Dade, what the dissertation does methodologically (satellite-derived heat exposure + socioeconomic + urban form data, decomposition analysis), and the headline takeaway.]*
+
+Rising land surface temperatures disproportionately affect lower-income communities in many US cities, but the *mechanisms* behind this "heat gap" are often unclear — is it simply that poorer neighbourhoods are hotter, or is the gap explained by measurable differences in urban form, such as vegetation cover, building density, and impervious surface? This dissertation investigates that question for Miami-Dade County, Florida, combining satellite-derived land surface temperature (LST) and vegetation data with census-tract socioeconomic indicators, and uses a Blinder-Oaxaca decomposition to separate the heat–income gap into a portion explained by urban form and a residual, unexplained portion.
+
+## Research Question
+
+**To what extent does urban form explain the relationship between heat exposure and socioeconomic status in Miami-Dade County, Florida?**
+
+### Sub-questions
+
+**SQ1.** Is there a statistically significant difference in heat exposure (land surface temperature) between lower-income and higher-income census tracts in Miami-Dade County?
+
+**SQ2.** How does the relationship between urban form (e.g. vegetation cover, building density, impervious surface) and heat exposure differ across income groups?
+
+**SQ3.** To what extent can the heat exposure gap between income groups be decomposed into a portion *explained* by differences in urban form versus an *unexplained* residual?
+
+::: {.callout-note}
+The three sub-questions above are drafted from the analysis workflow (income-group comparison → per-group regression → Blinder-Oaxaca decomposition) in the `Dissertation_MiamiHeat` repository. Swap in the exact wording from your dissertation text before publishing.
+:::
+
+## Study Area
+
+Miami-Dade County, Florida — chosen for its pronounced socioeconomic disparities, tropical climate with high year-round heat exposure risk, and rich open geospatial data (Social Vulnerability Index, building footprints, land cover).
+
+*[Optional: add a study area map image here, e.g. `![](images/study-area.png)`]*
